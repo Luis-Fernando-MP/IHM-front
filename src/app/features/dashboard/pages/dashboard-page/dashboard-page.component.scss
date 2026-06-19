@@ -1,0 +1,24 @@
+.dashboard-page__header h1 {
+  margin: 0;
+  font-size: clamp(1.9rem, 3vw, 2.6rem);
+}
+
+.dashboard-page__eyebrow {
+  margin: 0 0 0.35rem;
+  color: #0f766e;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.dashboard-page__message {
+  margin: 1rem 0 1.25rem;
+  color: #334155;
+}
+
+.dashboard-page__stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1rem;
+}

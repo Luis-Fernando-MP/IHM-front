@@ -1,0 +1,18 @@
+<section class="dashboard-page">
+  <header class="dashboard-page__header">
+    <div>
+      <p class="dashboard-page__eyebrow">Panel principal</p>
+      <h1>Resumen del sistema</h1>
+    </div>
+  </header>
+
+  <app-dashboard-toolbar (actionSelected)="handleQuickAction($event)" />
+
+  <p class="dashboard-page__message">{{ selectedMessage }}</p>
+
+  <section class="dashboard-page__stats" aria-label="Resumen de indicadores">
+    @for (stat of stats; track stat.title) {
+      <app-dashboard-stat-card [title]="stat.title" [value]="stat.value" [tone]="stat.tone" />
+    }
+  </section>
+</section>

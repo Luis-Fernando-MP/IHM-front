@@ -1,0 +1,29 @@
+.stat-card {
+  padding: 1.25rem;
+  border-radius: 1.2rem;
+  background: #fff;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
+}
+
+.stat-card p {
+  margin: 0 0 0.5rem;
+  color: #475569;
+}
+
+.stat-card strong {
+  font-size: 2rem;
+  color: #0f172a;
+}
+
+.stat-card--teal {
+  border-top: 4px solid #0f766e;
+}
+
+.stat-card--blue {
+  border-top: 4px solid #2563eb;
+}
+
+.stat-card--amber {
+  border-top: 4px solid #d97706;
+}
